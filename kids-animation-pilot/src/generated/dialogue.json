@@ -1,0 +1,382 @@
+{
+ "sampleRate": 48000,
+ "lines": [
+  {
+   "id": "bip_01",
+   "speaker": "BIP",
+   "text": "Ada! Evimizin içinde yağmur yağıyor!",
+   "tts": "Ada! Evimizin içinde yağmur yağıyor!",
+   "file": "audio/dialogue/bip_01.wav",
+   "duration": 2.427,
+   "words": [
+    {
+     "start": 0.0,
+     "end": 0.246,
+     "text": "Ada"
+    },
+    {
+     "start": 0.366,
+     "end": 1.099,
+     "text": "Evimizin"
+    },
+    {
+     "start": 1.099,
+     "end": 1.424,
+     "text": "içinde"
+    },
+    {
+     "start": 1.424,
+     "end": 1.796,
+     "text": "yağmur"
+    },
+    {
+     "start": 1.796,
+     "end": 2.229,
+     "text": "yağıyor"
+    }
+   ],
+   "engine": "edge-tts tr-TR-AhmetNeural pitch +30Hz rate +4% x1.2"
+  },
+  {
+   "id": "ada_01",
+   "speaker": "ADA",
+   "text": "Ben sadece minicik bir bulut yapacaktım!",
+   "tts": "Ben sadece minicik bir bulut yapacaktım!",
+   "file": "audio/dialogue/ada_01.wav",
+   "duration": 2.241,
+   "words": [
+    {
+     "start": 0.0,
+     "end": 0.185,
+     "text": "Ben"
+    },
+    {
+     "start": 0.185,
+     "end": 0.656,
+     "text": "sadece"
+    },
+    {
+     "start": 0.656,
+     "end": 1.057,
+     "text": "minicik"
+    },
+    {
+     "start": 1.069,
+     "end": 1.187,
+     "text": "bir"
+    },
+    {
+     "start": 1.187,
+     "end": 1.446,
+     "text": "bulut"
+    },
+    {
+     "start": 1.446,
+     "end": 2.071,
+     "text": "yapacaktım"
+    }
+   ],
+   "engine": "edge-tts tr-TR-EmelNeural pitch +18Hz rate +6% x1.1"
+  },
+  {
+   "id": "bip_02",
+   "speaker": "BIP",
+   "text": "Peki niye hep beni takip ediyor?",
+   "tts": "Peki niye hep beni takip ediyor?",
+   "file": "audio/dialogue/bip_02.wav",
+   "duration": 1.843,
+   "words": [
+    {
+     "start": 0.0,
+     "end": 0.203,
+     "text": "Peki"
+    },
+    {
+     "start": 0.227,
+     "end": 0.455,
+     "text": "niye"
+    },
+    {
+     "start": 0.455,
+     "end": 0.672,
+     "text": "hep"
+    },
+    {
+     "start": 0.684,
+     "end": 0.912,
+     "text": "beni"
+    },
+    {
+     "start": 0.912,
+     "end": 1.285,
+     "text": "takip"
+    },
+    {
+     "start": 1.297,
+     "end": 1.657,
+     "text": "ediyor"
+    }
+   ],
+   "engine": "edge-tts tr-TR-AhmetNeural pitch +30Hz rate +4% x1.2"
+  },
+  {
+   "id": "ada_02",
+   "speaker": "ADA",
+   "text": "Antenin parlıyor! Seni seçmiş!",
+   "tts": "Antenin parlıyor! Seni seçmiş!",
+   "file": "audio/dialogue/ada_02.wav",
+   "duration": 2.07,
+   "words": [
+    {
+     "start": 0.0,
+     "end": 0.385,
+     "text": "Antenin"
+    },
+    {
+     "start": 0.385,
+     "end": 0.939,
+     "text": "parlıyor"
+    },
+    {
+     "start": 1.138,
+     "end": 1.41,
+     "text": "Seni"
+    },
+    {
+     "start": 1.41,
+     "end": 1.929,
+     "text": "seçmiş"
+    }
+   ],
+   "engine": "edge-tts tr-TR-EmelNeural pitch +18Hz rate +6% x1.1"
+  },
+  {
+   "id": "bip_03",
+   "speaker": "BIP",
+   "text": "Şu zavallı çiçeğe baksana...",
+   "tts": "Şu zavallı çiçeğe baksana...",
+   "file": "audio/dialogue/bip_03.wav",
+   "duration": 1.702,
+   "words": [
+    {
+     "start": 0.0,
+     "end": 0.139,
+     "text": "Şu"
+    },
+    {
+     "start": 0.151,
+     "end": 0.644,
+     "text": "zavallı"
+    },
+    {
+     "start": 0.644,
+     "end": 0.981,
+     "text": "çiçeğe"
+    },
+    {
+     "start": 0.981,
+     "end": 1.509,
+     "text": "baksana"
+    }
+   ],
+   "engine": "edge-tts tr-TR-AhmetNeural pitch +30Hz rate +4% x1.2"
+  },
+  {
+   "id": "ada_03",
+   "speaker": "ADA",
+   "text": "Bir dakika! Aklıma bir şey geldi!",
+   "tts": "Bir dakika! Aklıma bir şey geldi!",
+   "file": "audio/dialogue/ada_03.wav",
+   "duration": 2.24,
+   "words": [
+    {
+     "start": 0.0,
+     "end": 0.152,
+     "text": "Bir"
+    },
+    {
+     "start": 0.152,
+     "end": 0.659,
+     "text": "dakika"
+    },
+    {
+     "start": 0.937,
+     "end": 1.314,
+     "text": "Aklıma"
+    },
+    {
+     "start": 1.314,
+     "end": 1.409,
+     "text": "bir"
+    },
+    {
+     "start": 1.409,
+     "end": 1.621,
+     "text": "şey"
+    },
+    {
+     "start": 1.621,
+     "end": 2.069,
+     "text": "geldi"
+    }
+   ],
+   "engine": "edge-tts tr-TR-EmelNeural pitch +18Hz rate +6% x1.1"
+  },
+  {
+   "id": "bip_04",
+   "speaker": "BIP",
+   "text": "Tamam bulut, peşimden gel!",
+   "tts": "Tamam bulut, peşimden gel!",
+   "file": "audio/dialogue/bip_04.wav",
+   "duration": 1.759,
+   "words": [
+    {
+     "start": 0.0,
+     "end": 0.313,
+     "text": "Tamam"
+    },
+    {
+     "start": 0.325,
+     "end": 0.614,
+     "text": "bulut"
+    },
+    {
+     "start": 0.818,
+     "end": 1.347,
+     "text": "peşimden"
+    },
+    {
+     "start": 1.371,
+     "end": 1.611,
+     "text": "gel"
+    }
+   ],
+   "engine": "edge-tts tr-TR-AhmetNeural pitch +30Hz rate +4% x1.2"
+  },
+  {
+   "id": "ada_04",
+   "speaker": "ADA",
+   "text": "İşe yaradı!",
+   "tts": "İşe yaradı!",
+   "file": "audio/dialogue/ada_04.wav",
+   "duration": 0.903,
+   "words": [
+    {
+     "start": 0.0,
+     "end": 0.237,
+     "text": "İşe"
+    },
+    {
+     "start": 0.237,
+     "end": 0.709,
+     "text": "yaradı"
+    }
+   ],
+   "engine": "edge-tts tr-TR-EmelNeural pitch +18Hz rate +6% x1.1"
+  },
+  {
+   "id": "bip_05",
+   "speaker": "BIP",
+   "text": "Sonunda kuruyacağım!",
+   "tts": "Sonunda kuruyacağım!",
+   "file": "audio/dialogue/bip_05.wav",
+   "duration": 1.28,
+   "words": [
+    {
+     "start": 0.0,
+     "end": 0.43,
+     "text": "Sonunda"
+    },
+    {
+     "start": 0.43,
+     "end": 1.127,
+     "text": "kuruyacağım"
+    }
+   ],
+   "engine": "edge-tts tr-TR-AhmetNeural pitch +30Hz rate +4% x1.2"
+  },
+  {
+   "id": "ada_05",
+   "speaker": "ADA",
+   "text": "BİP! Bu hiç adil değil!",
+   "tts": "Bip! Bu hiç adil değil!",
+   "file": "audio/dialogue/ada_05.wav",
+   "duration": 1.595,
+   "words": [
+    {
+     "start": 0.0,
+     "end": 0.15,
+     "text": "Bip"
+    },
+    {
+     "start": 0.369,
+     "end": 0.534,
+     "text": "Bu"
+    },
+    {
+     "start": 0.534,
+     "end": 0.734,
+     "text": "hiç"
+    },
+    {
+     "start": 0.793,
+     "end": 1.147,
+     "text": "adil"
+    },
+    {
+     "start": 1.147,
+     "end": 1.465,
+     "text": "değil"
+    }
+   ],
+   "engine": "edge-tts tr-TR-EmelNeural pitch +18Hz rate +6% x1.1"
+  },
+  {
+   "id": "bip_06",
+   "speaker": "BIP",
+   "text": "Sıra sende!",
+   "tts": "Sıra sende!",
+   "file": "audio/dialogue/bip_06.wav",
+   "duration": 0.905,
+   "words": [
+    {
+     "start": 0.0,
+     "end": 0.318,
+     "text": "Sıra"
+    },
+    {
+     "start": 0.318,
+     "end": 0.738,
+     "text": "sende"
+    }
+   ],
+   "engine": "edge-tts tr-TR-AhmetNeural pitch +30Hz rate +4% x1.2"
+  },
+  {
+   "id": "flower_sneeze",
+   "speaker": "FLOWER",
+   "text": "Ha... haa... hapşuu!",
+   "tts": "Ha... haaa... HAPŞUUU!",
+   "file": "audio/dialogue/flower_sneeze.wav",
+   "duration": 2.05,
+   "words": [
+    {
+     "start": 0.0,
+     "end": 0.111,
+     "text": "Ha"
+    },
+    {
+     "start": 0.223,
+     "end": 0.457,
+     "text": "haaa"
+    },
+    {
+     "start": 1.401,
+     "end": 1.847,
+     "text": "HAPŞUUU"
+    }
+   ],
+   "engine": "edge-tts tr-TR-EmelNeural pitch +60Hz rate +12% x1.35"
+  }
+ ]
+}

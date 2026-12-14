@@ -1,0 +1,5 @@
+node_modules/
+out/
+tools/
+public/audio/mix/_measure.wav
+__pycache__/

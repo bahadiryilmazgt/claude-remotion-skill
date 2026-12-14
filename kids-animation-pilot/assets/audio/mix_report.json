@@ -1,0 +1,100 @@
+{
+  "duration_s": 60.0,
+  "integrated_lufs": -16.1,
+  "true_peak_dbfs_approx": -2.0055273750305664,
+  "sfx_library_files": [
+    "ada_clap",
+    "ada_step_run",
+    "antenna_cork_pop",
+    "arm_extend_ratchet",
+    "arm_swish",
+    "bip_land_clank",
+    "bip_servo",
+    "bip_step_dance",
+    "bip_step_run",
+    "bip_step_scurry",
+    "bip_step_tiptoe",
+    "bloom_pop",
+    "button_click",
+    "clip_click",
+    "cloud_blow",
+    "cloud_inhale",
+    "cloud_swirl",
+    "drop_floor",
+    "drop_hair",
+    "drop_metal",
+    "drop_soil",
+    "drop_umbrella",
+    "idea_ding",
+    "jump_boing",
+    "machine_clunk",
+    "machine_ding",
+    "machine_puff",
+    "machine_whir",
+    "magic_twinkle",
+    "petal_flutter",
+    "plant_grow",
+    "rain_bed_loop",
+    "sneeze_burst",
+    "soil_bubble",
+    "surprise_boink",
+    "title_thock",
+    "umbrella_flap",
+    "umbrella_flip_boing",
+    "umbrella_fwump",
+    "umbrella_pop",
+    "wah_wah",
+    "whoosh_short",
+    "whoosh_soft"
+  ],
+  "levels_db_rms_per_scene": [
+    {
+      "scene": 1,
+      "dialogue": -21.5,
+      "sfx": -24.5,
+      "music": -23.7
+    },
+    {
+      "scene": 2,
+      "dialogue": -23.4,
+      "sfx": -22.1,
+      "music": -26.1
+    },
+    {
+      "scene": 3,
+      "dialogue": -21.4,
+      "sfx": -24.5,
+      "music": -22.2
+    },
+    {
+      "scene": 4,
+      "dialogue": -20.8,
+      "sfx": -30.3,
+      "music": -27.9
+    },
+    {
+      "scene": 5,
+      "dialogue": -24.8,
+      "sfx": -29.5,
+      "music": -26.9
+    },
+    {
+      "scene": 6,
+      "dialogue": -24.8,
+      "sfx": -25.4,
+      "music": -23.6
+    },
+    {
+      "scene": 7,
+      "dialogue": -24.7,
+      "sfx": -27.0,
+      "music": -21.3
+    },
+    {
+      "scene": 8,
+      "dialogue": -21.2,
+      "sfx": -30.8,
+      "music": -24.6
+    }
+  ]
+}

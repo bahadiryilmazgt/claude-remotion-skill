@@ -1,0 +1,34 @@
+{
+  "name": "kids-animation-pilot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tuhaf İşler Atölyesi — Bölüm 1: Bulutun Peşinde! (60 sn, 1920x1080, 24 fps 2D çocuk animasyonu pilotu)",
+  "type": "module",
+  "scripts": {
+    "voices": "python3 scripts/voices.py",
+    "lipsync": "python3 scripts/lipsync.py",
+    "cues": "tsx scripts/export-cues.ts",
+    "audio": "tsx scripts/export-cues.ts && python3 scripts/build_audio.py",
+    "audio:check": "python3 scripts/check_mix_intelligibility.py",
+    "srt": "tsx scripts/export-srt.ts",
+    "typecheck": "tsc --noEmit -p .",
+    "studio": "remotion studio src/index.ts",
+    "still": "remotion still src/index.ts Episode",
+    "render": "remotion render src/index.ts Episode out/episode_raw.mp4 --codec h264 --crf 17 --x264-preset slow --pixel-format yuv420p --color-space bt709 --audio-codec aac --audio-bitrate 192k --concurrency 4",
+    "finalize": "bash scripts/finalize.sh",
+    "previews": "bash scripts/previews.sh",
+    "build": "npm run audio && npm run srt && npm run render && npm run finalize && npm run previews",
+    "build:all": "npm run voices && npm run lipsync && npm run build"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

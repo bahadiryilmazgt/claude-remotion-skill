@@ -1,0 +1,26 @@
+bip_01         beklenen: Ada! Evimizin içinde yağmur yağıyor!
+               duyulan : Ada, elimizin içinde yağmur yağıyor.   (kelime benzerliği 0.80)
+ada_01         beklenen: Ben sadece minicik bir bulut yapacaktım!
+               duyulan : Ben sadece minicik bir bulut yapacaktım.   (kelime benzerliği 1.00)
+bip_02         beklenen: Peki niye hep beni takip ediyor?
+               duyulan : Peki niye hep beni takip ediyor?   (kelime benzerliği 1.00)
+ada_02         beklenen: Antenin parlıyor! Seni seçmiş!
+               duyulan : antenin parlıyor seni seçmiş   (kelime benzerliği 1.00)
+bip_03         beklenen: Şu zavallı çiçeğe baksana...
+               duyulan : Şu zavallı çiçeğe baksana.   (kelime benzerliği 1.00)
+ada_03         beklenen: Bir dakika! Aklıma bir şey geldi!
+               duyulan : Bir dakika. Aklıma bir şey geldi.   (kelime benzerliği 1.00)
+bip_04         beklenen: Tamam bulut, peşimden gel!
+               duyulan : Tamam Bulut, peşimden gel.   (kelime benzerliği 1.00)
+ada_04         beklenen: İşe yaradı!
+               duyulan : İşe yaradı.   (kelime benzerliği 1.00)
+flower_sneeze  beklenen: Ha... haa... hapşuu!
+               duyulan : Altyazı M.K.   (kelime benzerliği 0.00)
+bip_05         beklenen: Sonunda kuruyacağım!
+               duyulan : Sonunda koruyacağım.   (kelime benzerliği 0.50)
+ada_05         beklenen: BİP! Bu hiç adil değil!
+               duyulan : Bir, bu hiç adil değil.   (kelime benzerliği 0.80)
+bip_06         beklenen: Sıra sende!
+               duyulan : Sıra sende   (kelime benzerliği 1.00)
+
+ortalama kelime benzerliği: 0.84

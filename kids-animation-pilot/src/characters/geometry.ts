@@ -1,0 +1,42 @@
+// Karakter iskelet ölçüleri (yerel koordinat: orijin ayak ortası, yukarı = -y).
+// Çizim bileşenleri ve dünya-uzayı hesapları (anten, kafa üstü, yağmur çarpışması) aynı sabitleri kullanır.
+export const ADA = {
+  hipY: -175,
+  hipX: 20,
+  thigh: 80,
+  shin: 72,
+  shoulderX: 52,
+  shoulderY: -292,
+  upperArm: 70,
+  foreArm: 62,
+  neckY: -306,
+  headPivotY: -312,
+  headCY: -388,
+  headRX: 80,
+  headRY: 76,
+  bunX: 54,
+  bunY: -470,
+  bunR: 31,
+  headTopY: -466,
+};
+export const BIP = {
+  hipX: 20,
+  hipY: -40,
+  leg: 26,
+  bodyTop: -118,
+  bodyBottom: -36,
+  bodyRX: 47,
+  shoulderX: 46,
+  shoulderY: -98,
+  upperArm: 30,
+  foreArm: 28,
+  neckY: -118,
+  headTop: -224,
+  headBottom: -120,
+  headHalfW: 68,
+  headCY: -172,
+  antennaBaseY: -224,
+  antennaTipY: -266,
+  bulbR: 10,
+};
+export const CLOUD = { halfW: 100, halfH: 52, rainOffsetY: 40 };

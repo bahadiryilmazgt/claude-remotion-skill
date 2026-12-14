@@ -1,0 +1,77 @@
+{
+  "_comment": "Bölüm diyalogları. 'tts' TTS motoruna giden metin (okunuşu düzeltmek için), 'text' altyazıda görünen metin. Zamanlama src/timeline/episode.ts içindedir.",
+  "lines": [
+    {
+      "id": "bip_01",
+      "speaker": "BIP",
+      "text": "Ada! Evimizin içinde yağmur yağıyor!",
+      "tts": "Ada! Evimizin içinde yağmur yağıyor!"
+    },
+    {
+      "id": "ada_01",
+      "speaker": "ADA",
+      "text": "Ben sadece minicik bir bulut yapacaktım!",
+      "tts": "Ben sadece minicik bir bulut yapacaktım!"
+    },
+    {
+      "id": "bip_02",
+      "speaker": "BIP",
+      "text": "Peki niye hep beni takip ediyor?",
+      "tts": "Peki niye hep beni takip ediyor?"
+    },
+    {
+      "id": "ada_02",
+      "speaker": "ADA",
+      "text": "Antenin parlıyor! Seni seçmiş!",
+      "tts": "Antenin parlıyor! Seni seçmiş!"
+    },
+    {
+      "id": "bip_03",
+      "speaker": "BIP",
+      "text": "Şu zavallı çiçeğe baksana...",
+      "tts": "Şu zavallı çiçeğe baksana..."
+    },
+    {
+      "id": "ada_03",
+      "speaker": "ADA",
+      "text": "Bir dakika! Aklıma bir şey geldi!",
+      "tts": "Bir dakika! Aklıma bir şey geldi!"
+    },
+    {
+      "id": "bip_04",
+      "speaker": "BIP",
+      "text": "Tamam bulut, peşimden gel!",
+      "tts": "Tamam bulut, peşimden gel!"
+    },
+    {
+      "id": "ada_04",
+      "speaker": "ADA",
+      "text": "İşe yaradı!",
+      "tts": "İşe yaradı!"
+    },
+    {
+      "id": "bip_05",
+      "speaker": "BIP",
+      "text": "Sonunda kuruyacağım!",
+      "tts": "Sonunda kuruyacağım!"
+    },
+    {
+      "id": "ada_05",
+      "speaker": "ADA",
+      "text": "BİP! Bu hiç adil değil!",
+      "tts": "Bip! Bu hiç adil değil!"
+    },
+    {
+      "id": "bip_06",
+      "speaker": "BIP",
+      "text": "Sıra sende!",
+      "tts": "Sıra sende!"
+    },
+    {
+      "id": "flower_sneeze",
+      "speaker": "FLOWER",
+      "text": "Ha... haa... hapşuu!",
+      "tts": "Ha... haaa... HAPŞUUU!"
+    }
+  ]
+}

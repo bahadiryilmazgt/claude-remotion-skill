@@ -1,0 +1,12 @@
+[OK ] Kapsayıcı süresi: 60.000 sn
+[OK ] Görüntü kodeği: h264 High yuv420p
+[OK ] Çözünürlük: 1920x1080 (16:9)
+[OK ] Kare hızı: 24/1
+[OK ] Kare sayısı: 1440 kare = 60.000 sn
+[OK ] Ses kodeği: aac 48000 Hz, 2 kanal
+[OK ] Ses süresi: 60.000 sn
+[OK ] Altyazı izi: 1 iz (mov_text)
+[OK ] Ses-görüntü eşzamanlılığı: miks ile MP4 sesi arasındaki kayma 0.0 ms (korelasyon 0.999); miks, animasyonla aynı kare numaralarından üretildiği için kayma 0 ise diyalog/efektler kareye oturur
+[OK ] Ses yüksekliği: -16.1 LUFS (hedef -16), true peak -1.7 dBFS
+
+SONUÇ: TÜM KONTROLLER GEÇTİ

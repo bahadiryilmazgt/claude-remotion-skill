@@ -1,0 +1,12 @@
+bip_01         F0~ 204Hz | script: Ada! Evimizin içinde yağmur yağıyor!       | whisper: Ada Elimizin içinde yağmur yağıyor.
+ada_01         F0~ 261Hz | script: Ben sadece minicik bir bulut yapacaktım!   | whisper: Ben sadece minicik bir bulut yapacaktım.
+bip_02         F0~ 221Hz | script: Peki niye hep beni takip ediyor?           | whisper: Peki niye hep beni takip ediyor?
+ada_02         F0~ 281Hz | script: Antenin parlıyor! Seni seçmiş!             | whisper: antenin parlıyor, seni seçmiş
+bip_03         F0~ 201Hz | script: Şu zavallı çiçeğe baksana...               | whisper: şu zavallı çiçeğe baksana
+ada_03         F0~ 253Hz | script: Bir dakika! Aklıma bir şey geldi!          | whisper: Bir dakika. Aklıma bir şey geldi.
+bip_04         F0~ 205Hz | script: Tamam bulut, peşimden gel!                 | whisper: Tamam Bulut, peşimden gel.
+ada_04         F0~ 259Hz | script: İşe yaradı!                                | whisper: İşe yaradı.
+bip_05         F0~ 195Hz | script: Sonunda kuruyacağım!                       | whisper: Sonunda kurayacağım.
+ada_05         F0~ 257Hz | script: BİP! Bu hiç adil değil!                    | whisper: Dip. Bu hiç adil değil.
+bip_06         F0~ 208Hz | script: Sıra sende!                                | whisper: Sıra sende
+flower_sneeze  F0~ 457Hz | script: Haa... hapşuu!                             | whisper: Al hapşu
